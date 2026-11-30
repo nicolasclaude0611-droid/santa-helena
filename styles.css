@@ -685,3 +685,4 @@ html.modal-open { overflow: hidden; }
 /* Manual de identidad 2026: superficies grandes en azul institucional en degradado */
 .intro, .community, .foot { background: linear-gradient(135deg, #004BAD 0%, #1679C6 100%); }
 .trust__item:nth-child(1) { background: linear-gradient(135deg, #004BAD 0%, #1679C6 100%); }
+.foot__cols .foot__sub { margin-top: 18px; }
