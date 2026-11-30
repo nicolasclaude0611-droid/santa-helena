@@ -26,8 +26,8 @@ baja y mediana complejidad con 20 años en el Cesar y La Guajira (Colombia). Lem
   El mismo botón de parlante del formulario la silencia. Se generó con ElevenLabs (ver `helenita/ELEVENLABS.md`).
 - Todos los enlaces internos (`#seccion`) centran la sección bajo la barra (`scrollToBook` para agendar,
   `scrollToSection` para el resto, en `script.js`). Desde "Nuestros servicios" el formulario siempre pide la sede primero.
-- Contacto: WhatsApp 311 339 8988 (`https://wa.me/573113398988`), línea (605) 588 5690 ext. 201 a 301,
-  móviles 314 535 6846 y 318 768 9174.
+- Contacto: **Atención al usuario** = WhatsApp 311 339 8988 (`https://wa.me/573113398988`) y línea (605) 588 5690
+  ext. 201 a 301. Los móviles 314 535 6846 y 318 768 9174 van aparte como **Atención administrativa** (pedido de Nicolas, 30 nov 2026).
 
 ### Servicios y EPS por sede
 
